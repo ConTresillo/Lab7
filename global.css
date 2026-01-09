@@ -1,0 +1,26 @@
+/* ===== Combined Row for Problem 1 & 2 ===== */
+.problem-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+/* each problem keeps its own wrapper */
+.problem-row .problem-wrapper {
+    flex: 1;
+}
+
+/* unique visual separator */
+.problem-separator {
+    width: 6px;
+    background: repeating-linear-gradient(
+        45deg,
+        #000,
+        #000 4px,
+        transparent 4px,
+        transparent 8px
+    );
+    border-radius: 4px;
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complex Star Shape</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: transparent;
+        }
+
+        /* Container to hold the shape */
+        .star-stage {
+            position: relative;
+            width: 300px;
+            height: 300px;
+        }
+
+        /* Wrapper to center the shape logic */
+        .star-shape {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 200px;
+            height: 200px;
+            transform: translate(-50%, -50%);
+        }
+
+        /* Base Square Style */
+        .sq {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: blue; 
+        }
+
+        /* --- ROTATION LOGIC --- */
+        
+        /* CLUSTER A: 3 Triangles (Centered at 0 degrees) */
+        .rot-n4 { transform: rotate(-4deg); }
+        .rot-0  { transform: rotate(0deg); }
+        .rot-p4 { transform: rotate(4deg); }
+
+        /* CLUSTER B: 4 Triangles (Centered approx 30 degrees) */
+        /* We use 4 squares here to create the denser 4-point look */
+        .rot-22 { transform: rotate(22deg); }
+        .rot-27 { transform: rotate(27deg); }
+        .rot-32 { transform: rotate(32deg); }
+        .rot-37 { transform: rotate(37deg); }
+
+        /* CLUSTER C: 3 Triangles (Centered at 60 degrees) */
+        .rot-56 { transform: rotate(56deg); }
+        .rot-60 { transform: rotate(60deg); }
+        .rot-64 { transform: rotate(64deg); }
+
+    </style>
+</head>
+<body>
+
+    <div class="star-stage">
+        <div class="star-shape">
+            <div class="sq rot-n4"></div>
+            <div class="sq rot-0"></div>
+            <div class="sq rot-p4"></div>
+            
+            <div class="sq rot-22"></div>
+            <div class="sq rot-27"></div>
+            <div class="sq rot-32"></div>
+            <div class="sq rot-37"></div>
+            
+            <div class="sq rot-56"></div>
+            <div class="sq rot-60"></div>
+            <div class="sq rot-64"></div>
+        </div>
+    </div>
+
+</body>
+</html>

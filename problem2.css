@@ -1,0 +1,41 @@
+.p2-star {
+    width: 220px;
+    height: 220px;
+    position: relative;
+    margin: auto;
+}
+
+.star-shape {
+    position: absolute;
+    inset: 0;
+    animation: spin 6s linear infinite;
+}
+
+.sq {
+    position: absolute;
+    inset: 0;
+    background: #0a16ff;
+}
+
+/* rotation offsets (the jagged logic) */
+.r--4 { transform: rotate(-4deg); }
+.r-0  { transform: rotate(0deg); }
+.r-4  { transform: rotate(4deg); }
+
+.r-26 { transform: rotate(26deg); }
+.r-30 { transform: rotate(30deg); }
+.r-34 { transform: rotate(34deg); }
+
+.r-56 { transform: rotate(56deg); }
+.r-60 { transform: rotate(60deg); }
+.r-64 { transform: rotate(64deg); }
+
+.r-86 { transform: rotate(86deg); }
+.r-90 { transform: rotate(90deg); }
+.r-94 { transform: rotate(94deg); }
+
+/* whole-shape rotation */
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
